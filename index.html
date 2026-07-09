@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1X — Idea to App Store</title>
+<meta name="description" content="Speak or type your app idea. 1X builds it and ships it to the App Store.">
+<style>
+  :root {
+    --bg: #0a0a0b;
+    --fg: #f5f5f7;
+    --muted: #8a8a92;
+    --accent: #0a84ff;
+    --card: #141416;
+    --border: #232326;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #ffffff;
+      --fg: #0a0a0b;
+      --muted: #6e6e76;
+      --accent: #0a84ff;
+      --card: #f6f6f8;
+      --border: #e5e5ea;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 28px 0; display: flex; align-items: center; justify-content: space-between; }
+  .logo { font-weight: 700; font-size: 20px; letter-spacing: -0.02em; }
+  .logo span { color: var(--accent); }
+  nav a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 24px; }
+  nav a:hover { color: var(--fg); }
+  main { padding: 64px 0 96px; }
+  h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin: 0 0 20px;
+    font-weight: 700;
+  }
+  h1 em { color: var(--accent); font-style: normal; }
+  .sub {
+    font-size: clamp(16px, 2vw, 20px);
+    color: var(--muted);
+    max-width: 560px;
+    line-height: 1.5;
+    margin: 0 0 36px;
+  }
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent);
+    color: #fff;
+    padding: 14px 26px;
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+  }
+  .cta:hover { opacity: 0.9; }
+  .grid {
+    margin-top: 96px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+  }
+  .card .n { color: var(--accent); font-weight: 700; font-size: 13px; margin-bottom: 10px; }
+  .card h3 { margin: 0 0 8px; font-size: 17px; letter-spacing: -0.01em; }
+  .card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0;
+    color: var(--muted);
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">1<span>X</span></div>
+    <nav>
+      <a href="https://github.com/ShimonDeitel/100x">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Say your app idea.<br>Get an <em>App Store</em> app.</h1>
+    <p class="sub">
+      1X turns a spoken or typed idea into a real, native iOS app — generated,
+      built, and submitted to the App Store, no code required.
+    </p>
+    <a class="cta" href="https://github.com/ShimonDeitel/100x">View the source →</a>
+
+    <div class="grid">
+      <div class="card">
+        <div class="n">01</div>
+        <h3>Describe it</h3>
+        <p>Talk or type your idea in plain language — no spec, no wireframes.</p>
+      </div>
+      <div class="card">
+        <div class="n">02</div>
+        <h3>It gets built</h3>
+        <p>A native Swift/SwiftUI app is generated and compiled automatically.</p>
+      </div>
+      <div class="card">
+        <div class="n">03</div>
+        <h3>Ship it</h3>
+        <p>One click submits the finished app straight to the App Store.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <span>1X</span>
+    <a href="https://github.com/ShimonDeitel/100x">github.com/ShimonDeitel/100x</a>
+  </footer>
+</div>
+</body>
+</html>
